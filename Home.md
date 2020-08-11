@@ -1,1 +1,2 @@
-Welcome to the EnderCraft wiki!
+Welcome to the EnderCraft!
+(a small Plugin for Minecraft Spigot)
